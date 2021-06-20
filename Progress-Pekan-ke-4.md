@@ -1,0 +1,1 @@
+Membuat bagian halaman Home, tapi belum selesai. Baru setengahnya
