@@ -1,0 +1,1 @@
+Menyelesaikan bagian halaman Home, dan membuat tampilan halaman admin/dashboard dan admin/profil-guru. Tetapi pada bagian admin/profil-guru belum sampai pada tahap CRUD.
